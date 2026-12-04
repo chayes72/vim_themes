@@ -22,6 +22,7 @@ if exists('+termguicolors')
   set termguicolors
 endif
 colorscheme github-soft-dark
+highlight Normal guibg=NONE ctermbg=NONE
 ```
 
 Enable `termguicolors` only if your terminal supports true color. Without it,
