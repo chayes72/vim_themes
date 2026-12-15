@@ -2,10 +2,13 @@
 
 Custom Vim color schemes.
 
-## GitHub Soft Dark
+## Available color schemes
 
-This dark colorscheme matches the GitHub Soft Dark macOS Terminal profile. It
-supports true color and 256-color terminals.
+- `0x96f` matches the 0x96f macOS Terminal profile.
+- `dark-2026` matches the Dark 2026 macOS Terminal profile.
+- `github-soft-dark` matches the GitHub Soft Dark macOS Terminal profile.
+
+All schemes support true color and 256-color terminals.
 
 Copy the colorscheme into Vim's colors directory:
 
@@ -14,7 +17,11 @@ mkdir -p ~/.vim/colors
 cp colors/github-soft-dark.vim ~/.vim/colors/
 ```
 
-Add the following to `~/.vimrc`:
+Copy the matching file for another scheme, such as `colors/0x96f.vim` or
+`colors/dark-2026.vim`, if you want to use that one instead.
+
+Add the following to `~/.vimrc`, replacing `github-soft-dark` with the scheme
+you installed:
 
 ```vim
 syntax on
